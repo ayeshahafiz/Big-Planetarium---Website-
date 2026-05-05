@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Planets</title>
+    <!-- Font Awesome icons library (used for social media icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!--Main CSS stylesheet for the website-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="explore-body">
+    <!-- Skip Link for accessibility (helps keyboard users jump to the main section)-->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- background video -->
+    <div class="container-explore"> <video autoplay loop muted playsinline class="vid-explore" aria-hidden="true">
+            <source src="Media/explorebg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <header>
+        <!-- Header with navigation consisting of logo, menu toggle and navigation links -->
+        <nav aria-label="Main Navigation">
+            <div class="logo">
+                <img src="Media/logo.png" alt="Company Logo">
+                <h3> Big Planetarium </h3>
+            </div>
+
+            <!-- Menu Toggle -->
+            <div class="menu" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="Milkyway.html">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html" aria-current="page"> Explore Planets</a>
+                </li>
+                <li>
+                    <a href="saturn.html">Saturn</a>
+                </li>
+                <li>
+                    <a href="Gallery.html">Space Gallery</a>
+                </li>
+                <li>
+                    <a href="newsletter.html">News Letter</a>
+                </li>
+                <li>
+                    <a class="btn" href="#contacts">contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content (for accessibility + skip link target)-->
+    <main id="main-content">
+        <section class="explore-wrapper">
+
+            <!-- Explore planets introduction and cards section -->
+            <section class="planets">
+                <h2>Explore Planets</h2>
+                <p class="large"> Planets are diverse worlds shaped by gravity, time, and cosmic conditions. Some are
+                    scorching
+                    hot, others are frozen or covered in storms far larger than anything on Earth. By studying them, we
+                    learn
+                    how worlds form, evolve, and whether life might exist beyond our own planet.
+                    <br><br>From rocky surfaces to giant gas spheres, these planets reveal how diverse and fascinating
+                    our
+                    solar
+                    system truly is. Explore them below to discover what makes each one unique.
+                </p>
+                <h3 class="sub">Planets:</h3>
+
+                <!-- Grid container for planet cards -->
+                <div class="card-container">
+
+                    <div class="card">
+                        <img src="Media/Mercury.jpg" alt="Mercury in space">
+                        <h3>Mercury</h3>
+                        <p>The smallest planet and closest to the Sun, with extreme temperature changes and no
+                            atmosphere to
+                            retain heat.
+                        </p>
+
+                        <a href="#" class="card-button">Learn More...</a>
+                    </div>
+
+                    <!-- Individual planet card -->
+                    <div class="card">
+                        <img src="Media/Venus.jpg" alt="Venus in space">
+                        <h3>Venus</h3>
+                        <p>A hot, volcanic world with a thick toxic atmosphere, making it the hottest planet in the
+                            solar
+                            system.</p>
+                        <a href="#" class="card-button">Learn More...</a>
+                    </div>
+
+                    <div class="card">
+                        <img src="Media/Earth.jpg" alt="Earth in space">
+                        <h3>Earth</h3>
+                        <p>The only known planet to support life, with vast oceans, a breathable atmosphere, and diverse
+                            ecosystems.</p>
+                        <a href="#" class="card-button">Learn More...</a>
+                    </div>
+
+                    <div class="card">
+                        <img src="Media/Mars.jpg" alt="Mars in space">
+                        <h3>Mars</h3>
+                        <p>The red planet, known for its dusty surface and potential for past microbial life.</p>
+                        <a href="#" class="card-button">Learn More...</a>
+                    </div>
+
+                    <div class="card">
+                        <img src="Media/Jupiter.jpg" alt="Jupiter in space">
+                        <h3>Jupiter</h3>
+                        <p>The largest planet, a gas giant famous for its Great Red Spot and many moons.</p>
+                        <a href="#" class="card-button">Learn More...</a>
+                    </div>
+
+                    <div class="card">
+                        <img src="Media/Saturn.jpg" alt="Saturn in space">
+                        <h3>Saturn</h3>
+                        <p>A gas giant recognized for its stunning ring system made of ice and rock.</p>
+                        <a href="saturn.html" class="card-button">Learn More...</a>
+
+                    </div>
+
+                    <div class="card">
+                        <img src="Media/Uranus.jpg" alt="Uranus in space">
+                        <h3>Uranus</h3>
+                        <p>An icy giant that rotates on its side, giving it extreme seasons unlike any other planet.</p>
+                        <a href="#" class="card-button">Learn More...</a>
+
+                    </div>
+
+                    <div class="card">
+                        <img src="Media/Neptune.jpg" alt="Neptune in space">
+                        <h3>Neptune</h3>
+                        <p>A deep blue planet with the strongest winds in the solar system and a very cold atmosphere.
+                        </p>
+                        <a href="#" class="card-button">Learn More...</a>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Table section showing planetary data -->
+            <section id="table">
+                <div class="table-text">
+                    <h2> Cosmic Insights </h2>
+                    <p> Did you know the distances between planets and the Sun vary so greatly that the outer planets
+                        are
+                        millions of kilometres farther away than the inner ones?</p>
+                </div>
+                <div class="table-box">
+
+                    <table border="1">
+                        <caption>Distance of Planets from the Sun</caption>
+
+
+                        <thead>
+                            <tr>
+                                <th rowspan="2">Planet</th>
+                                <th rowspan="2">Diameter (km)</th>
+                                <th rowspan="2">Distance from Sun (km)</th>
+
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Mercury</td>
+                                <td>4,879 </td>
+                                <td>57,900,000
+                                </td>
+
+                            </tr>
+
+                            <tr>
+                                <td>Venus</td>
+                                <td>12,104</td>
+                                <td>108,200,000</td>
+
+                            </tr>
+
+                            <tr>
+                                <td>Earth</td>
+                                <td>12,756 </td>
+                                <td>149,600,000</td>
+
+                            </tr>
+
+                            <tr>
+                                <td>Mars</td>
+                                <td>6,792 </td>
+                                <td>227,900,000</td>
+
+                            </tr>
+
+                            <tr>
+                                <td>Jupiter</td>
+                                <td>142,984 </td>
+                                <td>778,600,000
+                                </td>
+
+                            </tr>
+
+                            <tr>
+                                <td>Saturn</td>
+                                <td>120,536 </td>
+                                <td>1,433,500,000</td>
+
+                            </tr>
+
+                            <tr>
+                                <td>Uranus </td>
+                                <td>51,118</td>
+                                <td>2,872,500,000
+                                </td>
+
+                            </tr>
+                            <tr>
+                                <td>Neptune</td>
+                                <td>49,528 </td>
+                                <td>4,495,100,000</td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+                </div>
+
+                <!-- Interactive fact section, uses JavaScript -->
+                <div class="fact-box">
+                    <button onclick="showFact()">
+                        Reveal a Space Fact <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                    </button>
+
+                    <p id="factText" aria-live="polite">Click the button to reveal a cosmic fact</p>
+                </div>
+            </section>
+
+
+        </section>
+    </main>
+
+    <!--footer: consists contact info, links and social media -->
+    <footer class="footer-explore">
+
+        <div class="footer-container">
+            <div class="footer-left">
+                <h2>BIG PLANNETARIUM</h2>
+                <p>Big Planetarium is dedicated to<br> exploring space, sharing knowledge,<br> and inspiring
+                    future
+                    explorers.
+                </p>
+                <a href="#">About Big Planetarium's Mission</a>
+            </div>
+            <div class="footer-center">
+                <h2>VISIT</h2>
+                <p> Baldwin Street, West Bristol,<br> SW5, UK 67XXX, England<br>Open daily: 10 am–5:30
+                    pm.<br><br>Plan Your Visit<br>Tickets</p>
+            </div>
+            <div class="footer-right">
+                <h2>ABOUT US</h2>
+                <p>Annual Exhibitions<br>Volunteering Programs<br>Productions
+                    Licensing<br>Careers<br>Visitor
+                    Pass</p>
+            </div>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            <a href="" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+            <a href="" aria-label="Google"><i class="fa-brands fa-google-plus" aria-hidden="true"></i></a>
+            <a href="" aria-label="Youtube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <!-- Footer Navigation -->
+        <div class="footer-nav">
+            <ul class="footer-links">
+
+                <li>
+                    <a href="Milkyway.html">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html" aria-current="page"> Explore Planets</a>
+                </li>
+                <li>
+                    <a href="saturn.html">Saturn</a>
+                </li>
+                <li>
+                    <a href="Gallery.html">Space Gallery</a>
+                </li>
+                <li>
+                    <a href="newsletter.html">News Letter</a>
+                </li>
+                <li>
+                    <a class="btn" href="#contacts">contact</a>
+                </li>
+
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <p>©Big Planetarium Bristol 2026 — All rights reserved. </p>
+        </div>
+    </footer>
+
+
+    <!--JavaScript for mobile navigation toggle -->
+    <script src="index.js"></script>
+
+    <!-- JavaScript for interactive fact section -->
+    <script>
+        const facts = [
+            "Mercury has no atmosphere, so temperatures swing from extreme heat to freezing cold.",
+            "Jupiter is so large that over 1,300 Earths could fit inside it.",
+            "A day on Venus is longer than a year on Venus.",
+            "Neptune has the fastest winds in the solar system, reaching up to 2,100 km/h.",
+            "Saturn’s rings are mostly made of ice and rock particles.",
+            "Mars has the largest volcano in the solar system, Olympus Mons.",
+            "The Sun contains 99.8% of the solar system’s total mass."
+        ];
+
+        function showFact() {
+            const randomIndex = Math.floor(Math.random() * facts.length);
+            document.getElementById("factText").innerText = facts[randomIndex];
+        }
+
+    </script>
+
+
+
+
+</body>
+
+</html>

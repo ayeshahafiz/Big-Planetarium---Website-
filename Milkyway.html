@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Big Planetarium</title>
+
+    <!-- Font Awesome icons library (used for social media icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!--Main CSS stylesheet for the website-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Skip Link for accessibility (helps keyboard users jump to the main section)-->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header with navigation consisting of logo, menu toggle and navigation links -->
+    <header>
+        <nav aria-label="Main navigation">
+            <div class="logo">
+                <img src="Media/logo.png" alt="Company Logo">
+                <h3> Big Planetarium </h3>
+            </div>
+
+            <!-- Menu Toggle -->
+            <div class="menu" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#" aria-current="page">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"> Explore Planets</a>
+                </li>
+                <li>
+                    <a href="saturn.html">Saturn</a>
+                </li>
+                <li>
+                    <a href="Gallery.html">Space Gallery</a>
+                </li>
+                <li>
+                    <a href="newsletter.html">News Letter</a>
+                </li>
+                <li>
+                    <a class="btn" href="#contacts">contact</a>
+                </li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content (for accessibility + skip link target)-->
+    <main id="main-content">
+
+        <!--Hero Section: with background Video and introduction text-->
+        <section>
+            <div class="container">
+                <video autoplay loop muted playsinline class="vid" aria-hidden="true">
+                    <source src="Media/bgmilkyway.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <div class="content">
+                    <h1>Explore the Milky Way
+                    </h1>
+
+                    <h2>
+                        Discover the Universe through interactive experiences! Explore planets, stars, and distant
+                        worlds in a way that’s engaging and accessible to all.
+                    </h2>
+
+
+                    <a href="#milkyway-about">Start Exploring</a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Milky Way Section: Educational section -->
+        <section id="milkyway-about">
+            <div class="milkyway-wrapper">
+                <div>
+                    <p id="small">A closer look at our galaxy</p>
+                    <h1>The Milky Way</h1>
+                    <p>
+                        The Milky Way is the galaxy we call home, containing billions of stars, planets, and cosmic
+                        systems.
+                        Our
+                        solar system lies within one of its spiral arms, orbiting the center of this vast and
+                        ever-moving
+                        galaxy.
+
+                        Because of its size, we can only study the Milky Way from within, using telescopes that detect
+                        light, radio waves, and other forms of radiation. Modern space missions, such as Gaia, are
+                        helping
+                        scientists map the positions and movements of billions of stars with incredible precision.
+
+                    </p>
+                </div>
+                <div class="milkyway-img">
+                    <img src="Media/milkywayhero.jpg" alt="Milky Way galaxy with glowing stars and cosmic dust">
+                </div>
+        </section>
+
+        <!--Mission Section: explains website goals-->
+        <section id="mission">
+
+            <h2>Our Mission</h2>
+
+            <div class="mission-container">
+
+                <!-- Mission 1 -->
+                <div class="mission-item">
+                    <h3>Educate</h3>
+                    <p>
+                        We aim to make space science simple, clear, and accessible
+                        to everyone, regardless of their background or experience.
+                    </p> <br>
+                    <img src="Media/mission1.webp"
+                        alt="Students learning about space with visual displays in projection dome">
+                </div>
+
+                <!-- Mission 2 -->
+                <div class="mission-item">
+                    <h3>Explore</h3>
+                    <p>
+                        We encourage curiosity by helping users explore planets,
+                        stars, and galaxies through interactive experiences.
+                    </p> <br>
+                    <img src="Media/mission2.jpg"
+                        alt="projection dome venue without audience, showing earth from space">
+                </div>
+
+                <!-- Mission 3 -->
+                <div class="mission-item">
+                    <h3>Inspire</h3>
+                    <p>
+                        We inspire future generations to develop a passion for
+                        science and discovery through engaging content.
+                    </p> <br>
+                    <img src="Media/mission3.jpg" alt="telescope pointing towards the sky in the planetarium">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- News Section: Displays latest space related news -->
+        <section id="space-news">
+
+            <h2>Latest Space Discoveries</h2>
+
+            <!--News filter buttons-->
+            <div class="news-buttons">
+                <button type="button">All</button>
+                <button type="button">Missions</button>
+                <button type="button">Planets</button>
+            </div>
+
+            <!--container for news cards-->
+            <div class="news-container">
+
+                <!-- Individual news cards -->
+                <div class="news-card planets">
+                    <img src="Media/news3.jpg" alt="Space rocket launch into sky">
+                    <h3>Major discoveries expected</h3>
+                    <p>A new telescope mission has been sent to study distant galaxies.</p>
+
+                </div>
+                <div class="news-card planets">
+                    <img src="Media/news2.jpg" alt="Mars surface with dust storms">
+                    <h3>A new comet spotted near Earth</h3>
+                    <p>Visible through telescopes in the night sky this month..</p>
+                </div>
+
+                <div class="news-card missions">
+                    <img src="Media/news6.webp"
+                        alt="Astronaut in space suit floating in space with Earth in the background">
+
+                    <h3>The Artemis Mission</h3>
+                    <p>NASA astronauts real time footage released</p>
+                </div>
+                <div class="news-card missions">
+                    <img src="Media/news7.webp" alt="Spaceship taking off with flames and smoke">
+                    <h3>New Space Mission Launched</h3>
+                    <p>After Artemis, another exciting mission has been launched...</p>
+                </div>
+                <div class="news-card planets">
+                    <img src="Media/news5.jpg" alt="Satellite in outerspace with earth in the background">
+                    <h3>VisaSatellite Launched</h3>
+                    <p>The boeing satellite has been successfully launched into orbit...</p>
+                </div>
+                <div class="news-card planets">
+                    <img src="Media/news1.jpg" alt="dark sky with stars in galaxy">
+                    <h3>UCL study discovers New Exoplanet</h3>
+                    <p>According to the search by UCL and university of cambridge...</p>
+                </div>
+                <div class="news-card planets">
+                    <img src="Media/news4.jpg" alt="Mars surface">
+                    <h3>Mars May Have Had Ancient Rivers</h3>
+                    <p>New research suggests Mineral patterns suggest long-term water flow on the surface...</p>
+                </div>
+                <div class="news-card planets">
+                    <img src="Media/news8.jpg" alt="spaceship point of view of earth from space">
+                    <h3>Latest Space Images released.</h3>
+                    <p>Exciting images from the latest space mission are now available...</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Closing section: encourages users to visit the planetarium-->
+        <section id="closing">
+            <h2>Visit Big Planetarium</h2>
+
+            <p>
+                Join us in Bristol for interactive exhibits, dome shows,
+                and immersive space experiences.
+            </p>
+
+            <p>Open daily 10am–5:30pm</p>
+
+            <a href="#contact" class="end-btn">Plan Your Visit</a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- footer: consists contact info, links and social media -->
+    <footer>
+
+        <div class="footer-container">
+            <div class="footer-left">
+                <h2>BIG PLANNETARIUM</h2>
+                <p>Big Planetarium is dedicated to<br> exploring space, sharing knowledge,<br> and inspiring future
+                    explorers.
+                </p>
+                <a href="#">About Big Planetarium's Mission</a>
+            </div>
+            <div class="footer-center">
+                <h2>VISIT</h2>
+                <p> Baldwin Street, West Bristol,<br> SW5, UK 67XXX, England<br>Open daily: 10 am–5:30
+                    pm.<br><br>Plan Your Visit<br>Tickets</p>
+            </div>
+            <div class="footer-right">
+                <h2>ABOUT US</h2>
+                <p>Annual Exhibitions<br>Volunteering Programs<br>Productions Licensing<br>Careers<br>Visitor Pass
+                </p>
+            </div>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            <a href="" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+            <a href="" aria-label="Google"><i class="fa-brands fa-google-plus" aria-hidden="true"></i></a>
+            <a href="" aria-label="Youtube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <!-- Footer Navigation -->
+        <div class="footer-nav">
+            <ul class="footer-links">
+                <li>
+                    <a href="Milkyway.html" aria-current="page">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"> Explore Planets</a>
+                </li>
+                <li>
+                    <a href="saturn.html">Saturn</a>
+                </li>
+                <li>
+                    <a href="Gallery.html">Space Gallery</a>
+                </li>
+                <li>
+                    <a href="newsletter.html">News Letter</a>
+                </li>
+                <li>
+                    <a class="btn" href="#contacts">contact</a>
+                </li>
+
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <p>©Big Planetarium Bristol 2026 — All rights reserved. </p>
+        </div>
+    </footer>
+
+
+    <!--JavaScript for mobile navigation toggle -->
+    <script src="index.js"></script>
+
+    <!-- Javascript for this page specifically -->
+    <script>
+
+        // News Filter Functionality: shows cards based on category
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const buttons = document.querySelectorAll(".news-buttons button");
+            const cards = document.querySelectorAll(".news-card");
+
+            buttons.forEach(button => {
+                button.addEventListener("click", function () {
+
+                    const category = this.textContent.toLowerCase();
+
+                    cards.forEach(card => {
+
+                        if (category === "all") {
+                            card.style.display = "block";
+                        }
+                        else {
+                            if (card.classList.contains(category)) {
+                                card.style.display = "block";
+                            }
+                            else {
+                                card.style.display = "none";
+                            }
+                        }
+
+                    });
+
+                });
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

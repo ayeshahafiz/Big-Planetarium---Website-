@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Quiz</title>
+
+    <!-- Font Awesome icons library (used for social media icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!--Main CSS stylesheet for the website-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="quiz">
+    <header>
+        <nav aria-label="Main navigation">
+            <div class="logo">
+                <img src="Media/logo.png" alt="Company Logo">
+                <h3> Big Planetarium </h3>
+            </div>
+
+            <!-- Menu Toggle -->
+            <div class="menu" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="Milkyway.html">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"> Explore Planets</a>
+                </li>
+                <li>
+                    <a href="saturn.html">Saturn</a>
+                </li>
+                <li>
+                    <a href="Gallery.html">Space Gallery</a>
+                </li>
+                <li>
+                    <a href="newsletter.html">News Letter</a>
+                </li>
+                <li>
+                    <a class="btn" href="#contacts">contact</a>
+                </li>
+
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Quiz Content -->
+    <main class="quiz-container">
+
+        <h1>Space Quiz</h1>
+        <p>Test your knowledge of the solar system!</p>
+
+        <!-- Quiz form consisting of questions  -->
+        <form id="quiz-form">
+
+            <fieldset>
+                <legend>1. Which planet is the largest?</legend>
+                <label><input type="radio" name="q1" value="mars"> Mars</label><br>
+                <label><input type="radio" name="q1" value="earth"> Earth</label><br>
+                <label><input type="radio" name="q1" value="jupiter"> Jupiter</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Which planet is known as the Red Planet?</legend>
+                <label><input type="radio" name="q2" value="venus"> Venus</label><br>
+                <label><input type="radio" name="q2" value="mars"> Mars</label><br>
+                <label><input type="radio" name="q2" value="saturn"> Saturn</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Saturn is mostly made of?</legend>
+                <label><input type="radio" name="q3" value="gas"> Gas</label><br>
+                <label><input type="radio" name="q3" value="rock"> Rock</label><br>
+                <label><input type="radio" name="q3" value="metal"> Metal</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Which planet is the smallest?</legend>
+                <label><input type="radio" name="q4" value="saturn"> Saturn</label><br>
+                <label><input type="radio" name="q4" value="mercury"> Mercury</label><br>
+                <label><input type="radio" name="q4" value="jupiter"> Jupiter</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>5. Which planet has rings?</legend>
+                <label><input type="radio" name="q5" value="mars"> Mars</label><br>
+                <label><input type="radio" name="q5" value="neptune"> Earth</label><br>
+                <label><input type="radio" name="q5" value="saturn"> Saturn</label>
+            </fieldset>
+
+            <!-- Submit button, triggers javascript function -->
+            <button type="button" onclick="checkAnswers()">Submit Quiz</button>
+
+        </form>
+
+        <!-- Result message -->
+        <p id="result" aria-live="polite"></p>
+
+    </main>
+    <!-- footer: consists contact info, links and social media -->
+    <footer class="footer-nl">
+
+        <div class="footer-container">
+            <div class="footer-left">
+                <h2>BIG PLANNETARIUM</h2>
+                <p>Big Planetarium is dedicated to<br> exploring space, sharing knowledge,<br> and inspiring
+                    future
+                    explorers.
+                </p>
+                <a href="#">About Big Planetarium's Mission</a>
+            </div>
+            <div class="footer-center">
+                <h2>VISIT</h2>
+                <p> Baldwin Street, West Bristol,<br> SW5, UK 67XXX, England<br>Open daily: 10 am–5:30
+                    pm.<br><br>Plan Your Visit<br>Tickets</p>
+            </div>
+            <div class="footer-right">
+                <h2>ABOUT US</h2>
+                <p>Annual Exhibitions<br>Volunteering Programs<br>Productions
+                    Licensing<br>Careers<br>Visitor
+                    Pass</p>
+            </div>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            <a href="" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+            <a href="" aria-label="Google"><i class="fa-brands fa-google-plus" aria-hidden="true"></i></a>
+            <a href="" aria-label="Youtube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <!-- Footer Navigation -->
+        <div class="footer-nav">
+            <ul class="footer-links">
+
+
+                <li>
+                    <a href="Milkyway.html">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"> Explore Planets</a>
+                </li>
+                <li>
+                    <a href="saturn.html">Saturn</a>
+                </li>
+                <li>
+                    <a href="Gallery.html">Space Gallery</a>
+                </li>
+                <li>
+                    <a href="newsletter.html">News Letter</a>
+                </li>
+                <li>
+                    <a class="btn" href="#contacts">contact</a>
+                </li>
+
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <p>©Big Planetarium Bristol 2026 — All rights reserved. </p>
+        </div>
+    </footer>
+
+    <!--JavaScript for mobile navigation toggle -->
+    <script src="index.js"></script>
+
+    <!-- Javascript quiz logic -->
+    <script>
+        function checkAnswers() {
+            // score starts at 0
+            let score = 0;
+
+            // Retrieving the user's selected answers from each radio button group
+            const q1 = document.querySelector('input[name="q1"]d:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            const q3 = document.querySelector('input[name="q3"]:checked');
+            const q4 = document.querySelector('input[name="q4"]:checked');
+            const q5 = document.querySelector('input[name="q5"]:checked');
+
+            // Checking answers and incremeting the score
+            if (q1 && q1.value === "jupiter") score++;
+            if (q2 && q2.value === "mars") score++;
+            if (q3 && q3.value === "gas") score++;
+            if (q4 && q4.value === "mercury") score++;
+            if (q5 && q5.value === "saturn") score++;
+
+            const result = document.getElementById("result");
+
+            // Displaying the result
+            if (score === 5) {
+                result.textContent = `Congratulations! you scored 5 out of 5 `;
+            }
+            else {
+                result.textContent = `You scored ${score} out of 5 `;
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
